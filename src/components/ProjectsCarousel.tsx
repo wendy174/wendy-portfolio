@@ -147,7 +147,7 @@ export function ProjectCarousel() {
                   rel="noopener noreferrer"
                   className="flex items-center gap-2"
                 >
-                  <ExternalLink className="h-5 w-5" /> Demo
+                  <ExternalLink className="h-5 w-5" /> {currentProject.demoLabel ?? "Demo"}
                 </a>
               </Button>
             </CardFooter>

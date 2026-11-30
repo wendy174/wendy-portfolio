@@ -58,7 +58,8 @@ const Skills: React.FC = () => {
                         "MongoDB",
                         "REST APIs",
                         "Node.js",
-                        "Pinecone"
+                        "Pinecone",
+                        "Stripe"
                       ].map((skill) => (
                         <Badge key={skill} className="bg-pink-100 text-pink-600 hover:bg-pink-200">
                           {skill}
@@ -102,7 +103,11 @@ const Skills: React.FC = () => {
                           "Retool",
                           "Appsmith",
                           "n8n",
-                          "Twilio"
+                          "Twilio",
+                          "Claude Code",
+                          "Lovable",
+                          "RAG",
+                          "Qdrant"
                       ].map((skill) => (
                         <Badge key={skill} className="bg-pink-100 text-pink-600 hover:bg-pink-200">
                           {skill}

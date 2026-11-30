@@ -6,6 +6,7 @@ import comicImg from "@/assets/comic.jpg";
 import groceryAgentImg from "@/assets/ai_agent.png"; 
 import chinatownImg from "@/assets/chinatown.png"; 
 import projectAssistantImg from "@/assets/projectAssistant.png";
+import rxStudyBuddyImg from "@/assets/rx_study_buddy.png";
 
 export type Project = {
   title: string;
@@ -15,9 +16,26 @@ export type Project = {
   technologies: string[];
   githubUrl: string;
   demoUrl: string;
+  /** Text on the link button; defaults to "Demo". */
+  demoLabel?: string;
 };
 
 export const projects: Project[] = [
+  {
+    title: "Winnie's Rx Study Buddy",
+    description:
+      "An all-in-one study platform for the New York pharmacy law exam (NY MPJE), live with free and paid plans",
+    image: rxStudyBuddyImg,
+    bullets: [
+      "New York and federal law side by side, 1,000+ practice questions (300+ on compounding), 760+ flashcards, and a full timed mock exam with an AI-written review",
+      "Kona, an AI tutor on Claude, uses RAG over a curated law library in Qdrant with hybrid keyword and semantic search, and answers with its sources",
+      "Built with Lovable and Claude Code, with Stripe payments; every part was read, rewritten and checked against primary sources",
+    ],
+    technologies: ["Lovable", "Claude Code", "Claude", "RAG", "Qdrant", "Stripe"],
+    githubUrl: "",
+    demoUrl: "https://rxstudybuddy.com",
+    demoLabel: "Visit site",
+  },
   {
     title: "AI Powered Publishing Assistant",
     description: "Project publishing automation tool built with n8n that synchronizes updates across portfolio, resume, and LinkedIn",
